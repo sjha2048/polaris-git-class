@@ -3,3 +3,5 @@
 # test edit
 
 # test edi2 
+
+* this is a sample class repository.
